@@ -1,0 +1,22 @@
+### 🚀 HIZLI BAŞLANGIÇ REHBERİ (QUICK START) ###
+
+Merhaba! Bu projeyi bilgisayarında sorunsuz çalıştırmak için aşağıdaki 3 adımı sırasıyla terminale/komut satırına kopyalayıp enter'a basman yeterlidir.
+
+--- ADIM 1: KÜTÜPHANELERİ KUR ---
+Gerekli yapay zeka ve veri analizi araçlarını yüklemek için:
+pip install -r requirements.txt
+
+--- ADIM 2: MODELİ EĞİT (HER ŞEYİ BAŞLAT) ---
+İnternetten ham veriyi çekecek, temizleyecek ve modeli eğitecek ana kod:
+python main.py
+(Bu işlem bittiğinde sonuçlar modellere ve grafiklere otomatik kaydedilir.)
+
+--- ADIM 3: TEST ET VE ANALİZİ GÖR! ---
+Eğitilen modeli çalıştırmak ve bir hastayı test edip "Kanser Yakalama (Recall)" oranını görmek için:
+python test/test_model.py
+(Ekranda senden bir sayı isteyecek, örneğin 10 yazıp enter'layabilirsin.)
+
+--- NOT: SIFIRLAMAK İSTERSEN ---
+Her şeyi silip sıfırdan ilk günkü gibi başlatmak istersen şu komutu gir:
+python clean.py
+Ardından tekrar Adım 2'den başlayabilirsin.
